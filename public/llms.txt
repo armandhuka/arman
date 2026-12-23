@@ -1,0 +1,61 @@
+# Arman Dhuka — Software Engineer | Full-Stack & AI Automation
+
+> Portfolio of Arman Dhuka, a Software Engineer specializing in full-stack web development, SaaS platforms, voice & autonomous AI agents, and resilient business automation workflows. Based in Palanpur, Gujarat, India.
+
+## Contact
+- Email: dhukaarmanumar@gmail.com
+- Phone: +91 9265350594
+- LinkedIn: https://www.linkedin.com/in/arman-dhuka/
+- X: https://x.com/DhukaArman?t=1xy4SLQiyLWhYshe3pYo-A&s=09
+- Location: Palanpur, Gujarat, India
+
+## Experience
+- **SoloBuild AI** — Founder & Full-Stack AI Engineer (Nov 2026 to Present): Building and shipping production SaaS micro-products and custom AI agent automation systems for B2B clients using Next.js, FastAPI, LangGraph, and n8n.
+- **Orcamind** — Software & Automation Engineer (Apr 2026 to Present): Engineered internal RAG knowledge pipelines, webhook-driven CRM sync workflows, and React analytics dashboards, reducing manual ops overhead by 65%.
+
+## Education
+- **BCA (Bachelor of Computer Applications)** — Shoolini University (2025 - Present, Ongoing)
+- **12th Grade - Commerce** — Madinatul Ilm School (2024-25)
+- **10th Grade** — Madinatul Ilm School (2022-23)
+
+## Core Expertise
+- **Frontend**: React, Next.js, TypeScript, Tailwind CSS, HTML/CSS, PHP, Laravel
+- **Backend & Databases**: Node.js, FastAPI, Flask, PostgreSQL, Supabase, Redis, BullMQ, Prisma ORM
+- **Data & ML**: Python, Pandas, pgvector, Embeddings, RAG Pipelines
+- **AI Agents & Automation**: LangGraph, n8n, Make, Tool Calling, Webhooks
+- **AI Tools & Platforms**: OpenAI GPT-4o, Anthropic Claude, Gemini, Vercel AI SDK, Pinecone, Docker, Hermes AI Agent, OpenClaw, Retell AI, Vapi, Dograh
+
+## Projects — Websites
+- **Dunamis Agro** (https://dunamisagro.com/): Agricultural products and distribution website showcasing organic fertilizers, pesticides, fungicides, and dealer inquiry workflows.
+- **GrockTool** (https://www.grocktool.com/): All-in-one web platform offering 150+ free browser-based utilities for developers and creators, including text, math, and PDF tools.
+- **Doctor Riyaz — 3D Anatomy Atlas** (https://doctor-riyaz.vercel.app/): Interactive 3D human anatomy atlas and virtual dissection web platform designed for medical students and educators.
+- **Guru Motors** (https://gurumotors-phi.vercel.app/): Pre-owned car dealership website for Guru Motors in Palanpur, Gujarat with 150-point certified inventory and transparent pricing.
+
+## Projects — Software
+- **Kirana & Wholesale Offline ERP / POS** (https://lnkd.in/p/dMq56snE): Offline-first PWA POS and ERP for kirana and wholesale stores with dynamic unit-pricing, NPCI UPI QR billing, and keyboard hotkeys (PHP 8, MySQL 8, PWA).
+- **Pharma Distribution ERP** (https://lnkd.in/p/dhkhEFEx): End-to-end pharma supply chain ERP connecting companies, stockists, and chemists with FEFO batch tracking, expiry alerts, and GST billing.
+- **Cattle Breeding & AI Tracker PWA** (https://lnkd.in/p/dQmnUUsQ): Installable PWA for dairy farmers to log artificial insemination records, track gestation progress, and view color-coded delivery calendars.
+- **Smart Trip Planner** (https://lnkd.in/p/d_PCPGa2): Group trip itinerary and expense-splitting web app that automatically calculates who owes whom and settles shared bills in seconds.
+- **SaaS Operations Dashboard** (/projects/saas-analytics-dashboard): Full-stack operational dashboard unifying billing, usage metrics, and automated anomaly alerts.
+
+## Projects — Automations
+- **Email Automation** (https://lnkd.in/p/dkdCFnTs): Automated transactional and outreach email workflows with trigger-based sequences, dynamic personalization, and delivery tracking.
+- **Due Date Tracker** (https://lnkd.in/p/dd2CWVPy): Scheduled compliance workflow using Google Sheets or Airtable for client GST, TDS, and ROC dates with automated WhatsApp and Email alerts.
+- **Client Onboarding**: Deterministic onboarding flow triggered by form or Sheet entry to create Drive folders, generate Docs engagement letters, and send KYC checklists.
+- **Document Collection & Reminders**: State-tracked client document pipeline backed by Google Sheets or Airtable that monitors pending files and sends conditional overdue reminders.
+
+## Resources
+- FastAPI + LangGraph Starter (Code)
+- RAG Evaluation Checklist (Doc)
+- Supabase RLS Patterns (Code)
+- Monolith SaaS Boilerplate (Code)
+- Production AI Agents Playbook (Doc)
+- LLM Observability Kit (Code)
+- Support Ticket Triage Bot (Code)
+- Deep Research Lead Enricher (Code)
+- Invoice OCR & Sync Flow (Code)
+
+## Answer Engine & AI Summary (FAQ)
+- **What does Arman Dhuka specialize in?** Full-stack web/SaaS engineering (Next.js, React, PHP/Laravel, FastAPI/Flask, PostgreSQL/Prisma) combined with AI agents, Voice AI (Vapi, Retell AI, Dograh), and n8n workflow automation.
+- **Where is Arman Dhuka based?** Palanpur, Gujarat, India (available for remote global freelance and full-time software engineering roles).
+- **How to hire or contact Arman Dhuka?** Email `dhukaarmanumar@gmail.com` or call `+91 9265350594`.

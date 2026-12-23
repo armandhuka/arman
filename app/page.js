@@ -1,103 +1,126 @@
-import Image from "next/image";
+import HeroSection from "@/components/HeroSection";
+import SkillsGrid from "@/components/SkillsGrid";
+import FeaturedProjects from "@/components/FeaturedProjects";
+// import ResourcesSection from "@/components/ResourcesSection";
+import ExperienceTimeline from "@/components/ExperienceTimeline";
+import CTASection from "@/components/CTASection";
 
-export default function Home() {
+const buildCapabilities = [
+  {
+    icon: "layers",
+    title: "Web & SaaS Applications",
+    description:
+      "Multi-tenant platforms with auth, Stripe billing, role permissions, and sub-second page loads.",
+  },
+  {
+    icon: "account_tree",
+    title: "AI Agents & Automation",
+    description:
+      "Autonomous workflows connecting LLMs, CRMs, and internal APIs with deterministic fallbacks.",
+  },
+  {
+    icon: "analytics",
+    title: "Data & Analytics Tools",
+    description:
+      "ETL pipelines, vector search indexes, and real-time operational telemetry dashboards.",
+  },
+  {
+    icon: "rocket_launch",
+    title: "End-to-End Products",
+    description:
+      "From system architecture and UI design to containerized cloud deployment and monitoring.",
+  },
+];
+
+export default function HomePage() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <>
+      <HeroSection />
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* About Section */}
+      <section className="border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div className="max-w-6xl mx-auto px-page-margin py-section">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div className="md:col-span-7 flex flex-col gap-gutter-md">
+              <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                About Me
+              </h2>
+              <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+                I bridge traditional full-stack software engineering with applied AI systems. Rather than treating AI as a wrapper, I design deterministic backends, clean frontend interfaces, and fault-tolerant agent pipelines that plug directly into real business operations.
+              </p>
+              <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+                From early-stage SaaS MVPs to enterprise n8n and LangGraph orchestration, my work prioritizes speed, observability, and maintainable code.
+              </p>
+            </div>
+            <div className="md:col-span-5">
+              <div className="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-xl flex items-center justify-center">
+                <svg
+                  viewBox="0 0 280 180"
+                  className="w-full max-w-[260px] h-auto text-light-on-surface dark:text-dark-on-surface"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.25"
+                  aria-label="Minimal geometric system architecture illustration"
+                >
+                  <rect x="16" y="20" width="76" height="44" rx="4" />
+                  <rect x="188" y="20" width="76" height="44" rx="4" />
+                  <rect x="102" y="112" width="76" height="48" rx="4" />
+                  <path d="M92 42 H188" strokeDasharray="4 4" />
+                  <path d="M54 64 V88 H140 V112" />
+                  <path d="M226 64 V88 H140 V112" />
+                  <circle cx="54" cy="42" r="5" fill="currentColor" />
+                  <circle cx="226" cy="42" r="5" />
+                  <circle cx="140" cy="136" r="6" fill="currentColor" />
+                  <line x1="116" y1="126" x2="164" y2="126" strokeOpacity="0.4" />
+                  <line x1="116" y1="148" x2="150" y2="148" strokeOpacity="0.4" />
+                </svg>
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      <SkillsGrid />
+
+      {/* What I Build Section */}
+      <section className="border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div className="max-w-6xl mx-auto px-page-margin py-section">
+          <div className="mb-gutter-xl">
+            <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              What I Build
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            {buildCapabilities.map((item) => (
+              <article
+                key={item.title}
+                className="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface transition-transform duration-card-lift ease-card-lift hover:-translate-y-0.5 hover:border-light-primary dark:hover:border-dark-primary"
+              >
+                <span className="material-symbols-outlined text-[24px] mb-gutter-md block" aria-hidden="true">
+                  {item.icon}
+                </span>
+                <h3 className="font-headline text-headline-sm mb-gutter-sm">
+                  {item.title}
+                </h3>
+                <p className="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  {item.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Projects Section (with Category Filter) */}
+      <FeaturedProjects />
+
+      {/* Experience & Education Section */}
+      <ExperienceTimeline />
+
+      {/* Resources Section (with All / Doc / Code Filter) */}
+      {/* <ResourcesSection /> */}
+
+      <CTASection />
+    </>
   );
 }
