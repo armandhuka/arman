@@ -44,19 +44,19 @@ export default function ExperienceTimeline() {
       id="experience"
       className="border-t border-light-outline-variant dark:border-dark-outline-variant"
     >
-      <div className="max-w-6xl mx-auto px-page-margin py-section">
+      <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-12 sm:py-section">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-start">
           {/* Experience Column */}
-          <div className="lg:col-span-7 flex flex-col">
+          <div className="lg:col-span-7 min-w-0 flex flex-col">
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface mb-gutter-xl">
               Experience
             </h2>
 
-            <div className="relative pl-6 border-l border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xl">
+            <div className="relative pl-5 sm:pl-6 border-l border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xl">
               {experiences.map((item) => (
                 <article key={`${item.company}-${item.period}`} className="relative">
                   <span
-                    className={`absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full ring-4 ring-light-background dark:ring-dark-background ${
+                    className={`absolute -left-[25px] sm:-left-[29px] top-1.5 w-2.5 h-2.5 rounded-full ring-4 ring-light-background dark:ring-dark-background ${
                       item.current
                         ? "bg-light-primary dark:bg-dark-primary"
                         : "border border-light-primary dark:border-dark-primary bg-light-background dark:bg-dark-background"
@@ -83,7 +83,7 @@ export default function ExperienceTimeline() {
           </div>
 
           {/* Education Column */}
-          <div className="lg:col-span-5 flex flex-col">
+          <div className="lg:col-span-5 min-w-0 flex flex-col">
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface mb-gutter-xl">
               Education
             </h2>

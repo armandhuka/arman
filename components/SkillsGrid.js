@@ -46,7 +46,7 @@ const skillCategories = [
 export default function SkillsGrid() {
   return (
     <section className="border-t border-light-outline-variant dark:border-dark-outline-variant">
-      <div className="max-w-6xl mx-auto px-page-margin py-section">
+      <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-12 sm:py-section">
         <div className="mb-gutter-xl">
           <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
             What I Work With

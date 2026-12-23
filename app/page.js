@@ -39,9 +39,9 @@ export default function HomePage() {
 
       {/* About Section */}
       <section className="border-t border-light-outline-variant dark:border-dark-outline-variant">
-        <div className="max-w-6xl mx-auto px-page-margin py-section">
+        <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-12 sm:py-section">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
-            <div className="md:col-span-7 flex flex-col gap-gutter-md">
+            <div className="md:col-span-7 min-w-0 flex flex-col gap-gutter-md">
               <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
                 About Me
               </h2>
@@ -84,7 +84,7 @@ export default function HomePage() {
 
       {/* What I Build Section */}
       <section className="border-t border-light-outline-variant dark:border-dark-outline-variant">
-        <div className="max-w-6xl mx-auto px-page-margin py-section">
+        <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-12 sm:py-section">
           <div className="mb-gutter-xl">
             <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
               What I Build

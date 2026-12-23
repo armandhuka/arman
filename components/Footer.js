@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="w-full border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface">
-      <div className="max-w-6xl mx-auto px-page-margin py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+      <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
         <div className="space-y-1">
           <p className="font-headline text-label-md text-light-on-surface dark:text-dark-on-surface">
             Software Engineer | Full-Stack &amp; AI Automation

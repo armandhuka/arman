@@ -18,7 +18,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 w-full bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-sm border-b border-light-outline-variant dark:border-dark-outline-variant">
-      <div className="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <div className="max-w-6xl mx-auto px-4 sm:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
         <Link
           href="/"
           onClick={() => setMobileMenuOpen(false)}
@@ -111,7 +111,7 @@ export default function Navbar() {
           aria-label="Mobile Navigation"
           className="md:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface"
         >
-          <div className="max-w-6xl mx-auto px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+          <div className="max-w-6xl mx-auto px-4 sm:px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
             {navLinks.map((link) => {
               const isActive = link.href === "/" && pathname === "/";
 
